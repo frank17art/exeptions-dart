@@ -13,3 +13,16 @@ void verifierMotdepasse(String mp) {
   }
   print("Mot de passe valide.");
 }
+void main() {
+  String Motdepasse = "123";
+  try {
+    verifierMotdepasse(Motdepasse);
+  } catch (e) {
+    print("Erreur: ${e.toString()}");
+  }
+  try {
+    verifierMotdepasse("monMotdePasseSecurise");
+  } catch (e) {
+    print("Erreur: ${e.toString()}");
+  }
+}
