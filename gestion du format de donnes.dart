@@ -7,5 +7,7 @@ void main(){
     print("Votre age est $age ans.");
   } on FormatException catch (e) {
     print("Erreur: Veuillez entrer un nombre valide pour l'âge.");
+  } finally {
+    print("fin de l'operation.");
   }
 }
